@@ -12,6 +12,12 @@ pip install -U pip setuptools wheel
 pip install -U spacy
 python -m spacy download en_core_web_sm
 
+On windows, I installed python3.13
+and 
+pip install spacy
+python -m spacy download en_core_web_sm
+
+
 To git clone parse_text.py on windows (https://gitforwindows.org/)install git for windows from the git website, then
 from a windows command prompt
 
