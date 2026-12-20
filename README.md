@@ -12,7 +12,7 @@ pip install -U pip setuptools wheel
 pip install -U spacy
 python -m spacy download en_core_web_sm
 
-To git clone on windows (https://gitforwindows.org/)install git for windows from the git website, then
+To git clone parse_text.py on windows (https://gitforwindows.org/)install git for windows from the git website, then
 from a windows command prompt
 
 git clone https://github.com/blueridge2/parse_text.git
