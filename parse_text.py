@@ -7,9 +7,16 @@
 # and cd to .venv directory
 # then I ran the command  python -m spacy download en_core_web_sm
 
-import spacy
+
 import argparse
 import sys
+try:
+    import spacy
+except ImportError as error:
+    print(f"{type(error).__name__}: {error}")
+    print(f"from the command line pip install spacy")
+    print(f"On linux this must be in a virtual environment")
+    exit(1)
 
 def read_file(path:str)->str:
     """
