@@ -44,7 +44,7 @@ def parse_text(language_model: str, text:str):
         print(f"to load the model from spacy.io")
         exit(1)
     else:
-        print(f"Loaded the spacy language model{language_model}")
+        print(f"Loaded the spacy language model {language_model}")
 
     doc = nlp(text)
 
