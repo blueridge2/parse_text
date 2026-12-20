@@ -16,3 +16,12 @@ To Run on Windows,
 python parse_text.py filename
 example
 python parse_text.py document.txt
+
+To git clone on windows install git for windows from the git website, then
+from a windows command prompt
+
+git clone https://github.com/blueridge2/parse_text.git
+
+The cd to parse_text and run 
+python parse_text.py document.txt
+
